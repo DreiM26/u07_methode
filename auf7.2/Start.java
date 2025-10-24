@@ -1,5 +1,5 @@
-//u07_methode
-// auf7.1
+// u07_methode
+// auf7.2
 
 import java.util.Scanner;
 
@@ -21,19 +21,6 @@ public class Start
 		q1 = kubikZahl.hochDrei(x);
 
 		System.out.println(q1);
-	}
-
-
-	public static class Rechner
-	{
-		public int hochDrei(int zahl)
-		{
-			int ergebnis;
-
-			ergebnis = zahl * zahl * zahl;
-
-			return ergebnis;
-		}
 	}
 }
 
